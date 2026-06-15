@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/enkh-uils-munkhtur-7b3767168)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/EnkhuilsMunkh)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:enkhuilsmunkhtur@email.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:enkhuilsmunkhtur@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=VlseMnhtr&style=for-the-badge&color=blue)
 
 ---
