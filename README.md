@@ -12,9 +12,25 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I'm working as a frontend developer and currently learning backend to build complete web applications
-- 💻 I build **web and mobile frontends** with React, Next.js and React Native. Learning Flutter. 
+- 💻 4 years building **web and mobile frontends** — React, Next.js, React Native
+- 🏛 I work mostly on **government and utility platforms** used across Mongolia
+- 🎯 Currently learning **Flutter** and building side projects with it
+- 🌱 Also exploring backend to understand the full stack
 - ⚡️ In my free time, I play basketball
+
+---
+### 🚀 What I've built
+
+Most of my work is closed-source. Systems I've contributed to at ASTVision:
+
+| Project | Description | Stack |
+|---|---|---|
+| [isf.mn](https://isf.mn) | National immigration services platform | Next.js, MobX, i18next |
+| [ewater.mn](https://ewater.mn) | Water utility platform + 2 mobile apps | Next.js, ArcGIS, React Native |
+| [my.tog.mn](https://my.tog.mn) | Electricity consumer platform + mobile app | Next.js, Leaflet, React Native |
+| [shilen.gov.mn](https://shilen.gov.mn) | Public finance transparency portal | Next.js, Nivo |
+
+**Side project:** [ub-air-mobile](https://github.com/VlseMnhtr/ub-air-mobile) — Ulaanbaatar air quality tracker built with Flutter, Cubit, and a repository layer.
 
 ---
 
@@ -36,9 +52,3 @@
 [LinkedIn](https://www.linkedin.com/in/enkh-uils-munkhtur-7b3767168/) · enkhuilsmunkhtur@gmail.com
 
 ---
-
-### 🔥 My Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=VlseMnhtr&hide_border=true&theme=tokyonight" />
-</div>
