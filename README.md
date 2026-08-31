@@ -48,7 +48,3 @@ Most of my work is closed-source. Systems I've contributed to at ASTVision:
 </p>
 
 ---
-### Contact
-[LinkedIn](https://www.linkedin.com/in/enkh-uils-munkhtur-7b3767168/) · enkhuilsmunkhtur@gmail.com
-
----
