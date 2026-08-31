@@ -14,7 +14,7 @@
 ### 👨‍💻 About Me
 
 - 🔭 I'm working as a frontend developer and currently learning backend to build complete web applications
-- 💻 I build **web and mobile frontends** with React, Next.js and React Native
+- 💻 I build **web and mobile frontends** with React, Next.js and React Native. Learning Flutter. 
 - ⚡️ In my free time, I play basketball
 
 ---
@@ -23,19 +23,18 @@
 
 <p align="left">
   <img src="https://github.com/devicons/devicon/raw/master/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" />&nbsp;
-  <img src="https://github.com/devicons/devicon/raw/master/icons/typescript/typescript-original.svg" height="42" alt="TypeScript" />&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/react/react-original-wordmark.svg" height="42" alt="React" />&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/nextjs/nextjs-original.svg" height="42" alt="Next.js" />&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/redux/redux-original.svg" height="42" alt="Redux" />&nbsp;
-  <img src="https://github.com/devicons/devicon/raw/master/icons/tailwindcss/tailwindcss-original.svg" height="42" alt="Tailwind" />&nbsp;
-  <img src="https://github.com/devicons/devicon/raw/master/icons/html5/html5-original.svg" height="42" alt="HTML5" />&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/css3/css3-original.svg" height="42" alt="CSS3" />&nbsp;
-  <img src="https://github.com/devicons/devicon/raw/master/icons/nodejs/nodejs-original-wordmark.svg" height="42" alt="Node.js" />&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/git/git-original-wordmark.svg" height="42" alt="Git" />&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/figma/figma-original.svg" height="42" alt="Figma" />
+  <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" height="42" alt="Dart" />
 </p>
 
 ---
+### Contact
+[LinkedIn](https://www.linkedin.com/in/enkh-uils-munkhtur-7b3767168/) · enkhuilsmunkhtur@gmail.com
 
 ### 🔥 My Stats
 
