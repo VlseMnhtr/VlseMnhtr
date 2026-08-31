@@ -1,4 +1,4 @@
-<img src="https://i.giphy.com/media/umYMU8G2ixG5mJBDo5/giphy.gif" width="140" align="right" />
+<img src="https://i.giphy.com/media/umYMU8G2ixG5mJBDo5/giphy.gif" width="120" align="right" />
 
 # Hi, I'm Enkh-Uils 👋
 
