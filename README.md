@@ -30,8 +30,11 @@ Most of my work is closed-source. Systems I've contributed to at ASTVision:
 | [my.tog.mn](https://my.tog.mn) | Electricity consumer platform + mobile app | Next.js, Leaflet, React Native |
 | [shilen.gov.mn](https://shilen.gov.mn) | Public finance transparency portal | Next.js, Nivo |
 
-**Side project:** [ub-air-mobile](https://github.com/VlseMnhtr/ub-air-mobile) — Ulaanbaatar air quality tracker built with Flutter, Cubit, and a repository layer.
+**Side projects:**
 
+- [ub-air-mobile](https://github.com/VlseMnhtr/ub-air-mobile) — Flutter, Cubit, repository pattern
+
+- [ub-air-web](https://github.com/VlseMnhtr/ub-air-web) — Next.js, TypeScript, Zod
 ---
 
 ### 🛠 Languages & Tools
