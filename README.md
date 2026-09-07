@@ -19,23 +19,6 @@
 - ⚡️ In my free time, I play basketball
 
 ---
-### 🚀 What I've built
-
-Most of my work is closed-source. Systems I've contributed to at ASTVision:
-
-| Project | Description | Stack |
-|---|---|---|
-| [isf.mn](https://isf.mn) | National immigration services platform | Next.js, MobX, i18next |
-| [ewater.mn](https://ewater.mn) | Water utility platform + 2 mobile apps | Next.js, ArcGIS, React Native |
-| [my.tog.mn](https://my.tog.mn) | Electricity consumer platform + mobile app | Next.js, Leaflet, React Native |
-| [shilen.gov.mn](https://shilen.gov.mn) | Public finance transparency portal | Next.js, Nivo |
-
-**Side projects:**
-
-- [ub-air-mobile](https://github.com/VlseMnhtr/ub-air-mobile) — Flutter, Cubit, repository pattern
-
-- [ub-air-web](https://github.com/VlseMnhtr/ub-air-web) — Next.js, TypeScript, Zod
----
 
 ### 🛠 Languages & Tools
 
