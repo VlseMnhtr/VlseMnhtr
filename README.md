@@ -1,4 +1,4 @@
-<img src="https://i.giphy.com/media/umYMU8G2ixG5mJBDo5/giphy.gif" width="120" align="right" />
+<!-- <img src="https://i.giphy.com/media/umYMU8G2ixG5mJBDo5/giphy.gif" width="120" align="right" />
 
 # Hi, I'm Enkh-Uils 👋
 
@@ -33,4 +33,4 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" height="42" alt="Dart" />
 </p>
 
----
+--- -->
